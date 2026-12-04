@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Reclassification Is All You Missed: Surfacing Variant Reinterpretation Need in Online Health Communities at Population Scale"
+type: software
+authors:
+  - family-names: Ravi
+    given-names: Kamalakkannan
+  - family-names: Nie
+    given-names: Mengshu
+  - family-names: Poduri
+    given-names: Annapurna
+  - family-names: Liu
+    given-names: Cong
+repository-code: "https://github.com/kamalravi/prism-variant-reinterpretation"
+identifiers:
+  - type: other
+    value: "arXiv:2611.07054"
