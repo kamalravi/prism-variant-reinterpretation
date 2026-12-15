@@ -1,0 +1,58 @@
+{
+  "n": 123,
+  "fetched": "2026-10-26",
+  "by_target": {
+    "all": {
+      "n": 123,
+      "created": {
+        "pre_existing": 98,
+        "new_after": 22,
+        "unexplained": 3
+      },
+      "evaluated": {
+        "new_after": 34,
+        "pre_existing": 85,
+        "unexplained": 4
+      }
+    },
+    "to_CONFLICTING": {
+      "n": 112,
+      "created": {
+        "pre_existing": 90,
+        "new_after": 19,
+        "unexplained": 3
+      },
+      "evaluated": {
+        "new_after": 31,
+        "pre_existing": 77,
+        "unexplained": 4
+      }
+    },
+    "not_to_CONFLICTING": {
+      "n": 11,
+      "created": {
+        "pre_existing": 8,
+        "new_after": 3
+      },
+      "evaluated": {
+        "pre_existing": 8,
+        "new_after": 3
+      }
+    }
+  },
+  "to_CONFLICTING_by_from": {
+    "B+LB": {
+      "pre_existing": 14,
+      "new_after": 5
+    },
+    "P+LP": {
+      "pre_existing": 33,
+      "new_after": 4,
+      "unexplained": 3
+    },
+    "VUS": {
+      "pre_existing": 43,
+      "new_after": 10
+    }
+  }
+}

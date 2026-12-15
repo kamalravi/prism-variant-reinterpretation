@@ -1,0 +1,27 @@
+category,label,n,note
+status,not_actionable,9383,
+status,confirmed,372,
+status,no_hit,214,
+status,gene_only_no_variant,493,
+status,no_usable_id,617,
+status,ambiguous_rsid_multi_variant,33,
+status,resolved_unverified,27,
+status,ambiguous_after_filter,92,
+status,not_in_clinvar,15,
+status,ambiguous_no_gene,6,
+status,dropped_garbage,1,
+funnel,not_actionable,9383,pruned
+funnel,not_resolvable,1471,declined
+funnel,resolved,399,confirmed + resolved_unverified
+funnel,no_datable_history,38,"current known, no as-of anchor"
+funnel,unmapped_significance,1,resolved but no significance bucket
+funnel,unchanged,237,as-of == current
+funnel,changed_outreach,123,as-of != current -> OUTREACH
+direction,to_conflicting,112,
+direction,to_pathogenic,5,
+direction,to_vus,2,
+direction,to_benign,4,
+control,recall_pct,77.1,"resolvable tiers 2+4, both-bucket match"
+control,precision_pct,99.7,of resolved
+source,real_db,RealDataArcticShift_e2e_step2.db,pipeline_branch2
+source,control_db,control_e2e_pipeline.db,pipeline_branch2 + e2e_answer_key

@@ -1,0 +1,48 @@
+{
+  "n": 123,
+  "n_releases": 59,
+  "run": "2026-10-26",
+  "groups": {
+    "all": {
+      "n": 123,
+      "status": {
+        "real_change": 38,
+        "no_change": 78,
+        "not_in_release": 7
+      },
+      "real_change_transitions": {
+        "VUS -> CONFLICTING": 21,
+        "P+LP -> CONFLICTING": 10,
+        "CONFLICTING -> B+LB": 2,
+        "P+LP -> B+LB": 2,
+        "CONFLICTING -> P+LP": 2,
+        "P+LP -> VUS": 1
+      }
+    },
+    "to_CONFLICTING": {
+      "n": 112,
+      "status": {
+        "real_change": 31,
+        "no_change": 74,
+        "not_in_release": 7
+      },
+      "real_change_transitions": {
+        "VUS -> CONFLICTING": 21,
+        "P+LP -> CONFLICTING": 10
+      }
+    },
+    "not_to_CONFLICTING": {
+      "n": 11,
+      "status": {
+        "real_change": 7,
+        "no_change": 4
+      },
+      "real_change_transitions": {
+        "CONFLICTING -> B+LB": 2,
+        "P+LP -> B+LB": 2,
+        "CONFLICTING -> P+LP": 2,
+        "P+LP -> VUS": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "categories": {
+    "Specialist genetics": {
+      "posts_in_category": 89467,
+      "orig_B2_rate_pct": 6.298,
+      "n_sampled_B2": 250,
+      "n_sampled_nonB2": 250,
+      "blind": {
+        "B2_kept_n": 212,
+        "B2_gained_n": 5,
+        "B2_gained_upper95_pct": 4.159,
+        "est_B2_rate_upper95_pct": 9.238,
+        "B2_kept_pct": 84.8,
+        "B2_gained_from_nonB2_pct": 2.0,
+        "est_B2_rate_pct": 7.215,
+        "label_unchanged_pct": 90.4
+      },
+      "control": {
+        "B2_kept_n": 229,
+        "B2_gained_n": 1,
+        "B2_gained_upper95_pct": 1.883,
+        "est_B2_rate_upper95_pct": 7.534,
+        "B2_kept_pct": 91.6,
+        "B2_gained_from_nonB2_pct": 0.4,
+        "est_B2_rate_pct": 6.144,
+        "label_unchanged_pct": 95.0
+      }
+    },
+    "Direct-to-consumer testing": {
+      "posts_in_category": 241459,
+      "orig_B2_rate_pct": 0.46,
+      "n_sampled_B2": 250,
+      "n_sampled_nonB2": 250,
+      "blind": {
+        "B2_kept_n": 170,
+        "B2_gained_n": 0,
+        "B2_gained_upper95_pct": 1.191,
+        "est_B2_rate_upper95_pct": 1.498,
+        "B2_kept_pct": 68.0,
+        "B2_gained_from_nonB2_pct": 0.0,
+        "est_B2_rate_pct": 0.313,
+        "label_unchanged_pct": 83.8
+      },
+      "control": {
+        "B2_kept_n": 226,
+        "B2_gained_n": 1,
+        "B2_gained_upper95_pct": 1.883,
+        "est_B2_rate_upper95_pct": 2.29,
+        "B2_kept_pct": 90.4,
+        "B2_gained_from_nonB2_pct": 0.4,
+        "est_B2_rate_pct": 0.814,
+        "label_unchanged_pct": 95.0
+      }
+    },
+    "Chronic / complex illness": {
+      "posts_in_category": 629191,
+      "orig_B2_rate_pct": 0.246,
+      "n_sampled_B2": 250,
+      "n_sampled_nonB2": 250,
+      "blind": {
+        "B2_kept_n": 204,
+        "B2_gained_n": 0,
+        "B2_gained_upper95_pct": 1.191,
+        "est_B2_rate_upper95_pct": 1.389,
+        "B2_kept_pct": 81.6,
+        "B2_gained_from_nonB2_pct": 0.0,
+        "est_B2_rate_pct": 0.201,
+        "label_unchanged_pct": 87.4
+      },
+      "control": {
+        "B2_kept_n": 226,
+        "B2_gained_n": 0,
+        "B2_gained_upper95_pct": 1.191,
+        "est_B2_rate_upper95_pct": 1.41,
+        "B2_kept_pct": 90.4,
+        "B2_gained_from_nonB2_pct": 0.0,
+        "est_B2_rate_pct": 0.222,
+        "label_unchanged_pct": 94.0
+      }
+    },
+    "General medical advice": {
+      "posts_in_category": 2940490,
+      "orig_B2_rate_pct": 0.101,
+      "n_sampled_B2": 250,
+      "n_sampled_nonB2": 3250,
+      "blind": {
+        "B2_kept_n": 192,
+        "B2_gained_n": 1,
+        "B2_gained_upper95_pct": 0.146,
+        "est_B2_rate_upper95_pct": 0.223,
+        "B2_kept_pct": 76.8,
+        "B2_gained_from_nonB2_pct": 0.03,
+        "est_B2_rate_pct": 0.108,
+        "label_unchanged_pct": 90.1
+      },
+      "control": {
+        "B2_kept_n": 221,
+        "B2_gained_n": 2,
+        "B2_gained_upper95_pct": 0.194,
+        "est_B2_rate_upper95_pct": 0.282,
+        "B2_kept_pct": 88.4,
+        "B2_gained_from_nonB2_pct": 0.06,
+        "est_B2_rate_pct": 0.151,
+        "label_unchanged_pct": 97.0
+      }
+    }
+  },
+  "notes": [
+    "Stratified sample: per category, posts the run labelled B2 and posts it did not.",
+    "Estimated rate = P(orig B2) * P(B2 kept | orig B2) + P(orig non-B2) * P(B2 gained | orig non-B2).",
+    "control arm = same input WITH the subreddit line, rerun now (temperature 0): measures run-to-run variation.",
+    "Extra non-B2 posts (arm_group 'extra') are pooled with the stratified non-B2 posts of their category.",
+    "gained_upper95_pct = exact one-sided 95% upper bound (Clopper-Pearson) on P(B2 gained | orig non-B2).",
+    "est_B2_rate_upper95_pct plugs that bound into the estimated rate."
+  ],
+  "pooled_B2_kept_pct": {
+    "blind": 77.8,
+    "control": 90.2
+  },
+  "pilot_B2_precision_vs_consensus": {
+    "original_run_with_name": "83.7% (82/98)",
+    "blind": {
+      "tp": 87,
+      "fp": 18,
+      "precision_pct": 82.9,
+      "n_agreed_scored": 268
+    },
+    "control": {
+      "tp": 81,
+      "fp": 16,
+      "precision_pct": 83.5,
+      "n_agreed_scored": 268
+    }
+  }
+}

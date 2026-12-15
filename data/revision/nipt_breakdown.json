@@ -1,0 +1,106 @@
+{
+  "generated": "2026-10-27T20:22:38.038017+00:00",
+  "run_id": "e2e_20260708T185259Z",
+  "nipt": {
+    "posts": 13566,
+    "b2": 2384,
+    "share_of_all_b2_pct": 21.2,
+    "all_b2": 11253
+  },
+  "b2_rate_by_category": {
+    "Specialist genetics": {
+      "b2": 5635,
+      "posts": 89467,
+      "pct": 6.298,
+      "ci95": [
+        6.141,
+        6.459
+      ]
+    },
+    "Direct-to-consumer testing": {
+      "b2": 1110,
+      "posts": 241459,
+      "pct": 0.46,
+      "ci95": [
+        0.434,
+        0.487
+      ]
+    },
+    "Chronic / complex illness": {
+      "b2": 1546,
+      "posts": 629191,
+      "pct": 0.246,
+      "ci95": [
+        0.234,
+        0.258
+      ]
+    },
+    "General medical advice": {
+      "b2": 2962,
+      "posts": 2940490,
+      "pct": 0.101,
+      "ci95": [
+        0.097,
+        0.104
+      ]
+    }
+  },
+  "b2_rate_by_category_without_nipt": {
+    "Specialist genetics": {
+      "b2": 3251,
+      "posts": 75901,
+      "pct": 4.283,
+      "ci95": [
+        4.141,
+        4.43
+      ]
+    },
+    "Direct-to-consumer testing": {
+      "b2": 1110,
+      "posts": 241459,
+      "pct": 0.46,
+      "ci95": [
+        0.434,
+        0.487
+      ]
+    },
+    "Chronic / complex illness": {
+      "b2": 1546,
+      "posts": 629191,
+      "pct": 0.246,
+      "ci95": [
+        0.234,
+        0.258
+      ]
+    },
+    "General medical advice": {
+      "b2": 2962,
+      "posts": 2940490,
+      "pct": 0.101,
+      "ci95": [
+        0.097,
+        0.104
+      ]
+    }
+  },
+  "branch2_nipt": {
+    "b2_posts": 2384,
+    "findings": {
+      "declined:not_actionable": 2318,
+      "declined:no_usable_id": 30,
+      "declined:gene_only_no_variant": 15,
+      "declined:no_hit": 6,
+      "declined:not_in_clinvar": 4,
+      "unchanged": 4,
+      "declined:ambiguous_after_filter": 3,
+      "P+LP -> CONFLICTING": 2,
+      "P+LP -> VUS": 1,
+      "declined:confirmed": 1
+    },
+    "not_actionable": 2318,
+    "not_actionable_pct": 97.2,
+    "in_123_candidates": 3,
+    "n_candidates": 123
+  },
+  "pilot_nipt_posts": 0
+}

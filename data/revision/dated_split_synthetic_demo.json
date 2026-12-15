@@ -1,0 +1,28 @@
+{
+  "n_posts": 60,
+  "releases_used": [
+    "2023-01",
+    "2023-08",
+    "2024-02"
+  ],
+  "status": {
+    "found": 60
+  },
+  "found": 60,
+  "archived_equals_answer_key_historical": 19,
+  "archived_equals_current": 24,
+  "changed_after_test_date": 36,
+  "archived_vs_current_transitions": {
+    "CONFLICTING -> VUS": 3,
+    "P+LP -> VUS": 3,
+    "VUS -> P+LP": 6,
+    "B+LB -> CONFLICTING": 1,
+    "CONFLICTING -> B+LB": 5,
+    "P+LP -> CONFLICTING": 1,
+    "VUS -> CONFLICTING": 4,
+    "CONFLICTING -> P+LP": 8,
+    "VUS -> B+LB": 3,
+    "B+LB -> VUS": 2
+  },
+  "note": "Synthetic posts carry a real ClinVar VariationID and a test date. The answer key's historical bucket is a single submission at that time, while the archive gives ClinVar's overall classification, so the two need not agree."
+}

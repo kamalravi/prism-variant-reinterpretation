@@ -1,0 +1,291 @@
+{
+ "release_now": "2026-10",
+ "prereg": "measures fixed before the full runs",
+ "pilot": {
+  "n_agreed": 268,
+  "prism": {
+   "tp": 82,
+   "fp": 16,
+   "fn": 19,
+   "precision": 0.8367346938775511,
+   "recall_on_sample": 0.8118811881188119,
+   "precision_ci95": [
+    0.7511,
+    0.8969
+   ]
+  },
+  "claude": {
+   "tp": 72,
+   "fp": 5,
+   "fn": 29,
+   "unparsed": 0,
+   "precision": 0.9351,
+   "precision_ci95": [
+    0.8568,
+    0.9719
+   ],
+   "recall_on_sample": 0.7129
+  },
+  "codex": {
+   "tp": 82,
+   "fp": 5,
+   "fn": 19,
+   "unparsed": 0,
+   "precision": 0.9425,
+   "precision_ci95": [
+    0.8724,
+    0.9752
+   ],
+   "recall_on_sample": 0.8119
+  },
+  "qwen": {
+   "tp": 28,
+   "fp": 1,
+   "fn": 73,
+   "unparsed": 0,
+   "precision": 0.9655,
+   "precision_ci95": [
+    0.8282,
+    0.9939
+   ],
+   "recall_on_sample": 0.2772
+  }
+ },
+ "truth_now_found": 123,
+ "candidates": {
+  "n": 123,
+  "archive_status": {
+   "real_change": 38,
+   "no_change": 78,
+   "not_in_release": 7
+  },
+  "prism": {
+   "now_vs_latest_release": {
+    "n": 123,
+    "agree": 121,
+    "abstain": 0,
+    "rate": 0.9837
+   },
+   "test_date_vs_archive": {
+    "n": 116,
+    "agree": 26,
+    "abstain": 0,
+    "rate": 0.2241
+   },
+   "changed_vs_archive_split": {
+    "n": 116,
+    "agree": 38,
+    "abstain": 0,
+    "rate": 0.3276
+   },
+   "changed_on_not_in_release": 7
+  },
+  "claude": {
+   "routed_B2": {
+    "k": 118,
+    "n": 123,
+    "rate": 0.9593,
+    "ci95": [
+     0.9084,
+     0.9825
+    ]
+   },
+   "gene_match": {
+    "k": 102,
+    "n": 123,
+    "rate": 0.8293,
+    "ci95": [
+     0.7531,
+     0.8855
+    ]
+   },
+   "gene_variant_match": {
+    "k": 84,
+    "n": 123,
+    "rate": 0.6829,
+    "ci95": [
+     0.5962,
+     0.7586
+    ]
+   },
+   "now_vs_latest_release": {
+    "n": 84,
+    "agree": 69,
+    "abstain": 2,
+    "rate": 0.8214
+   },
+   "test_date_vs_archive": {
+    "n": 79,
+    "agree": 49,
+    "abstain": 7,
+    "rate": 0.6203
+   },
+   "changed_vs_archive_split": {
+    "n": 79,
+    "agree": 49,
+    "abstain": 7,
+    "rate": 0.6203
+   },
+   "changed_on_not_in_release": 5,
+   "prism_on_same_variants": {
+    "now_vs_latest_release": {
+     "n": 84,
+     "agree": 83,
+     "abstain": 0,
+     "rate": 0.9881
+    },
+    "test_date_vs_archive": {
+     "n": 79,
+     "agree": 18,
+     "abstain": 0,
+     "rate": 0.2278
+    },
+    "changed_vs_archive_split": {
+     "n": 79,
+     "agree": 26,
+     "abstain": 0,
+     "rate": 0.3291
+    },
+    "changed_on_not_in_release": 5
+   }
+  },
+  "codex": {
+   "routed_B2": {
+    "k": 114,
+    "n": 123,
+    "rate": 0.9268,
+    "ci95": [
+     0.8668,
+     0.961
+    ]
+   },
+   "gene_match": {
+    "k": 95,
+    "n": 123,
+    "rate": 0.7724,
+    "ci95": [
+     0.6907,
+     0.8375
+    ]
+   },
+   "gene_variant_match": {
+    "k": 74,
+    "n": 123,
+    "rate": 0.6016,
+    "ci95": [
+     0.5133,
+     0.6838
+    ]
+   },
+   "now_vs_latest_release": {
+    "n": 74,
+    "agree": 53,
+    "abstain": 17,
+    "rate": 0.7162
+   },
+   "test_date_vs_archive": {
+    "n": 68,
+    "agree": 21,
+    "abstain": 47,
+    "rate": 0.3088
+   },
+   "changed_vs_archive_split": {
+    "n": 68,
+    "agree": 21,
+    "abstain": 47,
+    "rate": 0.3088
+   },
+   "changed_on_not_in_release": 6,
+   "prism_on_same_variants": {
+    "now_vs_latest_release": {
+     "n": 74,
+     "agree": 73,
+     "abstain": 0,
+     "rate": 0.9865
+    },
+    "test_date_vs_archive": {
+     "n": 68,
+     "agree": 18,
+     "abstain": 0,
+     "rate": 0.2647
+    },
+    "changed_vs_archive_split": {
+     "n": 68,
+     "agree": 26,
+     "abstain": 0,
+     "rate": 0.3824
+    },
+    "changed_on_not_in_release": 6
+   }
+  },
+  "qwen": {
+   "routed_B2": {
+    "k": 84,
+    "n": 123,
+    "rate": 0.6829,
+    "ci95": [
+     0.5962,
+     0.7586
+    ]
+   },
+   "gene_match": {
+    "k": 70,
+    "n": 123,
+    "rate": 0.5691,
+    "ci95": [
+     0.4808,
+     0.6532
+    ]
+   },
+   "gene_variant_match": {
+    "k": 63,
+    "n": 123,
+    "rate": 0.5122,
+    "ci95": [
+     0.4248,
+     0.5988
+    ]
+   },
+   "now_vs_latest_release": {
+    "n": 63,
+    "agree": 5,
+    "abstain": 0,
+    "rate": 0.0794
+   },
+   "test_date_vs_archive": {
+    "n": 58,
+    "agree": 19,
+    "abstain": 1,
+    "rate": 0.3276
+   },
+   "changed_vs_archive_split": {
+    "n": 58,
+    "agree": 32,
+    "abstain": 1,
+    "rate": 0.5517
+   },
+   "changed_on_not_in_release": 5,
+   "prism_on_same_variants": {
+    "now_vs_latest_release": {
+     "n": 63,
+     "agree": 63,
+     "abstain": 0,
+     "rate": 1.0
+    },
+    "test_date_vs_archive": {
+     "n": 58,
+     "agree": 14,
+     "abstain": 0,
+     "rate": 0.2414
+    },
+    "changed_vs_archive_split": {
+     "n": 58,
+     "agree": 21,
+     "abstain": 0,
+     "rate": 0.3621
+    },
+    "changed_on_not_in_release": 5
+   }
+  }
+ }
+}

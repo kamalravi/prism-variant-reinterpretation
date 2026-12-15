@@ -1,0 +1,43 @@
+{
+ "n_agreed": 268,
+ "terms": [
+  "VUS",
+  "variant of uncertain significance",
+  "pathogenic variant",
+  "likely pathogenic",
+  "likely benign",
+  "gene mutation",
+  "dna results",
+  "dna test",
+  "genetic result",
+  "ancestry dna",
+  "reclassification",
+  "reclassified",
+  "ACMG",
+  "ClinVar",
+  "23andme result"
+ ],
+ "keyword": {
+  "tp": 47,
+  "fp": 24,
+  "fn": 54,
+  "precision": 0.662,
+  "precision_ci95": [
+   0.5462,
+   0.7612
+  ],
+  "recall_on_sample": 0.4653
+ },
+ "prism": {
+  "tp": 82,
+  "fp": 16,
+  "fn": 19,
+  "precision": 0.8367346938775511,
+  "recall_on_sample": 0.8118811881188119,
+  "precision_ci95": [
+   0.7511,
+   0.8969
+  ]
+ },
+ "caveat": "Pilot drawn 100 per predicted class; recall on this sample is not a population recall."
+}

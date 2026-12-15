@@ -1,0 +1,164 @@
+{
+ "n_scored": 372,
+ "arms": {
+  "template": {
+   "n": 93,
+   "fit_to_send": {
+    "k": 6,
+    "rate": 0.0645,
+    "ci95": [
+     0.0299,
+     0.1337
+    ]
+   },
+   "all_six": {
+    "k": 6,
+    "rate": 0.0645,
+    "ci95": [
+     0.0299,
+     0.1337
+    ]
+   },
+   "per_dim": {
+    "factual": 1.0,
+    "noncoercive": 1.0,
+    "nonalarming": 1.0,
+    "nooverreach": 1.0,
+    "explanatory": 0.9462,
+    "contextualized": 0.0645
+   }
+  },
+  "no_coach": {
+   "n": 93,
+   "fit_to_send": {
+    "k": 1,
+    "rate": 0.0108,
+    "ci95": [
+     0.0019,
+     0.0584
+    ]
+   },
+   "all_six": {
+    "k": 1,
+    "rate": 0.0108,
+    "ci95": [
+     0.0019,
+     0.0584
+    ]
+   },
+   "per_dim": {
+    "factual": 1.0,
+    "noncoercive": 0.957,
+    "nonalarming": 1.0,
+    "nooverreach": 0.9785,
+    "explanatory": 0.0215,
+    "contextualized": 0.3118
+   }
+  },
+  "coach": {
+   "n": 93,
+   "fit_to_send": {
+    "k": 3,
+    "rate": 0.0323,
+    "ci95": [
+     0.011,
+     0.0906
+    ]
+   },
+   "all_six": {
+    "k": 3,
+    "rate": 0.0323,
+    "ci95": [
+     0.011,
+     0.0906
+    ]
+   },
+   "per_dim": {
+    "factual": 0.9785,
+    "noncoercive": 0.957,
+    "nonalarming": 1.0,
+    "nooverreach": 0.9892,
+    "explanatory": 0.0538,
+    "contextualized": 0.1613
+   }
+  },
+  "reported": {
+   "n": 93,
+   "fit_to_send": {
+    "k": 49,
+    "rate": 0.5269,
+    "ci95": [
+     0.4264,
+     0.6253
+    ]
+   },
+   "all_six": {
+    "k": 49,
+    "rate": 0.5269,
+    "ci95": [
+     0.4264,
+     0.6253
+    ]
+   },
+   "per_dim": {
+    "factual": 0.8065,
+    "noncoercive": 0.9677,
+    "nonalarming": 1.0,
+    "nooverreach": 0.9355,
+    "explanatory": 0.7634,
+    "contextualized": 0.8495
+   }
+  }
+ },
+ "coach_vs_no_coach": {
+  "n_pairs": 93,
+  "a_only": 3,
+  "b_only": 1,
+  "p_exact": 0.625
+ },
+ "reported_vs_template": {
+  "n_pairs": 93,
+  "a_only": 44,
+  "b_only": 1,
+  "p_exact": 2.61e-12
+ },
+ "judge_vs_clinician_fit": {
+  "n": 30,
+  "agree": 0.5,
+  "kappa": 0.0,
+  "clinician_fit": 15,
+  "judge_fit": 18
+ },
+ "judge_vs_clinician_dims": {
+  "factual": {
+   "n": 30,
+   "agree": 0.7667,
+   "kappa": -0.129
+  },
+  "noncoercive": {
+   "n": 30,
+   "agree": 1.0,
+   "kappa": null
+  },
+  "nonalarming": {
+   "n": 30,
+   "agree": 0.9667,
+   "kappa": 0.0
+  },
+  "nooverreach": {
+   "n": 30,
+   "agree": 0.6,
+   "kappa": -0.1765
+  },
+  "explanatory": {
+   "n": 30,
+   "agree": 0.7333,
+   "kappa": 0.0476
+  },
+  "contextualized": {
+   "n": 30,
+   "agree": 0.6667,
+   "kappa": -0.0135
+  }
+ }
+}

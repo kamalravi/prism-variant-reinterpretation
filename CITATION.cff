@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "PRISM: code and data for Reclassification Is All You Missed"
+type: software
+license: MIT
+authors:
+  - family-names: Ravi
+    given-names: Kamalakkannan
+  - family-names: Nie
+    given-names: Mengshu
+  - family-names: Poduri
+    given-names: Annapurna
+  - family-names: Liu
+    given-names: Cong
+repository-code: "https://github.com/kamalravi/prism-variant-reinterpretation"
+preferred-citation:
+  type: conference-paper
+  title: "Reclassification Is All You Missed: Surfacing Variant Reinterpretation Need in Online Health Communities at Population Scale"
+  authors:
+    - family-names: Ravi
+      given-names: Kamalakkannan
+    - family-names: Nie
+      given-names: Mengshu
+    - family-names: Poduri
+      given-names: Annapurna
+    - family-names: Liu
+      given-names: Cong
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27)"
+  year: 2027
+  identifiers:
+    - type: other
+      value: "arXiv:2611.07054"
